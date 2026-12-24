@@ -5,13 +5,15 @@
 A two-colour invariant proves Zhou’s conjecture (arXiv:2609.08963v1, §2, p. 4, after Lemma 10) that six is the sharp minimum degree forcing every reverse triangle–star move to be strong throughout every finite history. The argument extends the six-regular case implicit in Jeffries and Yeats to graphs of mixed degrees. We exhibit a five-move history that loses an edge at minimum degree five and prove that no shorter history can do so. For minimum degree at least six, a matching criterion characterizes when forward moves suffice, extending cases studied by Gregg, Mattman, Porat and Todd.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25604732](https://doi.org/10.5281/zenodo.25604732)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25604731](https://doi.org/10.5281/zenodo.25604731)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [zhou-strong-reverse-degree-six](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhou-strong-reverse-degree-six?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of Zhou’s conjecture on strong triangle–star moves. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhou-strong-reverse-degree-six?version=3
+Haobo Ma, Wenlin Zhang (2026). Proof of Zhou’s conjecture on strong triangle–star moves. Mathesis, version 3. https://doi.org/10.5281/zenodo.25604732
 
 ## Statement progress
 
