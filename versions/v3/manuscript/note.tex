@@ -1,0 +1,305 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Proof of Zhou's conjecture on strong triangle--star moves},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Graph reachability; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Proof of Zhou's conjecture on strong\\triangle--star moves}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A two-colour invariant proves Zhou's conjecture (arXiv:2609.08963v1, \S2, p.~4, after Lemma~10) that six is the sharp minimum degree forcing every reverse triangle--star move to be strong throughout every finite history. The argument extends the six-regular case implicit in Jeffries and Yeats to graphs of mixed degrees. We exhibit a five-move history that loses an edge at minimum degree five and prove that no shorter history can do so. For minimum degree at least six, a matching criterion characterizes when forward moves suffice, extending cases studied by Gregg, Mattman, Porat and Todd.
+\end{abstract}
+
+\section{When is a reverse move strong?}
+We use Zhou's moves on finite simple undirected graphs
+\cite[Definitions 3--5, p.~3]{zhou}. A forward \mbox{$\Delta$--$Y$} move removes
+the three edges of a triangle and joins its vertices to a new centre.
+An ordinary reverse \mbox{$Y$--$\Delta$} move deletes a vertex of degree three
+and joins every pair of its neighbours, retaining just one copy of each edge.
+The reverse move is \emph{strong} if these neighbours were independent.
+Only then does the move preserve the number of edges. In a fixed
+history, we call the surviving vertices of the starting graph original.
+
+Zhou proved that all reverse moves are strong throughout every history
+from a graph of minimum degree at least seven. Immediately after Lemma~10
+\cite[\S2, p.~4]{zhou}, Zhou writes, ``We conjecture that the tight
+condition for this lemma is $\delta(G)\geq 6$.'' Here $\delta(G)$ denotes
+minimum degree. The difficulty at six is that even an original vertex can
+drop to degree three, as in Zhou's example on the complete graph $K_7$ \cite[p.~2]{zhou}.
+
+\begin{theorem}\label{thm:main}
+Let $G$ be a finite simple graph in which every vertex has degree at least
+six. After any finite sequence of forward and ordinary reverse moves from
+$G$, every vertex of degree three has independent neighbours. Thus allowing
+only strong reverses leaves the reachable family unchanged. There exists a
+finite simple graph of minimum degree five for which the two reachable
+families differ even up to isomorphism.
+\end{theorem}
+
+Goldberg, Mattman and Naimi \cite[p.~3, below Table~1]{gmn} observed the
+absence of a degree-three vertex on a triangle in several families, including
+that of $K_7$. For simple six-regular starting graphs the upper bound also
+follows from Jeffries and Yeats \cite[\S4.4, Proposition~4.10 and its proof,
+pp.~27--28, and Lemma~4.15, pp.~29--30]{jy}. Jeffries and Yeats replace a triangle by three doubled spokes, preserving degree. Throughout the resulting
+class, multiplicities are at most two and no triangle contains a doubled edge.
+Hence every triangle in the underlying simple graph lifts to a triangle of
+single edges. A vertex with three distinct neighbours has three doubled
+spokes by regularity, so its neighbours are independent and the inverse
+move applies. This lifts any ordinary history one step at a time.
+
+\section{The two-colour invariant}
+We encode doubled spokes by a two-colouring that works even when the degrees differ. A \emph{crossing} edge joins vertices
+of different colours. Give each crossing edge weight two and each other edge
+weight one. The weighted degree is the sum of the incident edge weights.
+Maintain three conditions: every weighted degree is at least six, every
+triangle is monochromatic, and the crossing subgraph has no four-cycle
+(induced or otherwise). The constant colouring satisfies all three on $G$.
+
+For a forward move the old triangle is monochromatic. Give the new centre
+the opposite colour. Each of the three old vertices exchanges two weight-one
+edges for one weight-two edge, and the centre has weighted degree six. Other
+weighted degrees do not change. The centre lies on no triangle because its
+neighbours have just been made independent. If a crossing four-cycle uses
+the centre, the vertex opposite it has crossing edges to two vertices of the
+old triangle. Those two edges and the old edge between the two triangle
+vertices would have formed a mixed-colour triangle before the move. A crossing
+four-cycle avoiding the centre would already have been present.
+
+For an ordinary reverse move the centre has three incident edges, so the
+weighted-degree bound forces all three to be crossing. Its neighbours have
+the same colour as one another, and no two are adjacent: such an edge would
+form a mixed-colour triangle with the centre. Thus the move is strong. Keep
+the colours of surviving vertices. Each of the three neighbours exchanges
+one weight-two edge for two weight-one edges. Other weighted degrees do not
+change. The crossing subgraph only loses edges. A new mixed-colour triangle
+would have to use a newly added edge $ab$ between two neighbours of the deleted
+centre and an opposite-colour vertex $z$. The old crossing edges from $z$ and
+from the centre to both $a$ and $b$ would form a crossing four-cycle. Induction
+on history length gives the upper bound in Theorem~\ref{thm:main}.
+
+\section{A shortest history losing an edge at degree five}
+Start with $K_7$ on $0,\ldots,6$ and delete $06$ and $14$, where $ij$ denotes
+the edge $\{i,j\}$. Its minimum degree is five and it has nineteen edges.
+In Table~\ref{tab:moves}, the triple in a forward row is the triangle. In a
+reverse row it is the full neighbourhood of the centre. The present pairs
+are edges on the triple immediately before the move.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}clcccr@{}}
+\toprule
+Step & Move & Triple & Centre & Present pairs & Edges after \\
+\midrule
+1 & $\Delta$--$Y$ & $0,1,2$ & $7$ & $01,02,12$ & 19 \\
+2 & $\Delta$--$Y$ & $0,3,4$ & $8$ & $03,04,34$ & 19 \\
+3 & $Y$--$\Delta$ & $5,7,8$ & $0$ & none & 19 \\
+4 & $\Delta$--$Y$ & $1,5,7$ & $9$ & $15,17,57$ & 19 \\
+5 & $Y$--$\Delta$ & $3,6,9$ & $1$ & $36$ & 18 \\
+\bottomrule
+\end{tabular}
+\caption{An ordinary history whose last move is not strong.}
+\label{tab:moves}
+\end{table}
+
+The first move leaves the second triangle intact. Together the first two
+moves replace $01,02,03,04$ at vertex $0$ by $07,08$, leaving exactly the
+neighbours $5,7,8$. They are independent because $7$ was joined only to
+$0,1,2$ and $8$ only to $0,3,4$. The reverse at $0$ creates $57$, completing
+the triangle $157$ with $15$ from the seed and $17$ from step~1.
+Just before step~4, vertex $1$ has neighbours $3,5,6,7$; step~4 replaces its
+edges to $5,7$ by the edge to $9$. The edge $36$ is unchanged from the seed,
+and the new vertex $9$ has no edge to $3$ or $6$.
+The final move therefore deletes three edges and inserts only two. Forward moves,
+strong reverses and isomorphisms preserve edge count, so together they
+cannot reach this endpoint. This proves failure at every threshold $d\le5$.
+
+
+\paragraph{Why five moves are necessary.}
+No history of fewer than five moves can lose an edge from a graph
+of minimum degree at least five. To see this, fix such a graph admitting
+a loss and take a shortest history with a loss. Until the first reverse, the moves
+act on edge-disjoint original triangles. Indeed, each new centre has
+independent neighbours and forward moves add no edges between old vertices
+\cite[p.~4]{gmpt}. If the first reverse deleted a new centre,
+edge-disjointness would let us commute its creation past all intervening
+moves and cancel the pair, as in Zhou's proof of Theorem~2
+\cite[p.~10]{zhou}. This contradicts minimality. Thus the first
+reverse deletes an original vertex.
+
+If it began
+with degree $d$ and lay in $t$ of the triangles, then $d-t=3$ and
+$2t\le d$. Thus $(d,t)=(5,2)$ or $(6,3)$. Its neighbours are the $t$
+centres and at most one original vertex, which belongs to none of those
+triangles. The centres are pairwise nonadjacent, so the reverse is strong.
+
+If three or more moves preceded it,
+a loss needs at least five steps. If just two preceded it, the triangles
+shared only the deleted vertex. Each other original vertex still has
+degree at least four, and both centres now have degree four. A fourth
+move cannot be a reverse.
+
+\paragraph{The icosahedron.}
+A different example follows from the two-terminal planar reduction
+theorem of Epifanov \cite{epi} (see \cite[\S1.1, p.~1]{ce} and the
+algorithm of Feo and Provan \cite[p.~572]{fp}). Choose two terminals
+in the icosahedral graph. It is connected and planar, so Feo and Provan
+give a reduction to one edge using series and parallel reductions and
+triangle--star moves in both directions. Suppose every reachable reverse
+is strong.
+
+Inductively, each prefix consists of ordinary moves and leaves a simple
+graph of minimum degree at least three. This holds initially by
+five-regularity. Simplicity excludes parallel reductions and the degree
+bound excludes series reductions. A forward move acts on vertices of degree
+at least four, since a degree-three vertex on a triangle would admit a
+non-strong reverse. Each degree drops by one and the centre has
+degree three. A strong reverse preserves simplicity and raises the
+degrees of its three neighbours. This proves the induction, contradicting
+the final single edge. Hence some reverse loses an edge.
+
+\section{The boundary between strong and forward moves}
+
+Zhou lists three conventions for reverse moves \cite[pp.~1--2]{zhou}.
+
+\begin{corollary}
+From a finite simple graph of minimum degree at least six, allowing
+parallel edges in reverse moves, merging them, or requiring strong reverses
+gives the same histories. In particular no graph
+in the family contains a degree-three vertex on a triangle.
+\end{corollary}
+\begin{proof}
+Before the first parallel edge the history is ordinary. Its next reverse
+has independent neighbours by Theorem~1, so it cannot create that edge.
+An edge between two neighbours of a degree-three vertex would itself
+permit a non-strong reverse.
+\end{proof}
+
+Thus a reversible family containing a graph of minimum degree at least six cannot
+supply the contraction site sought in Question~3 of Goldberg, Mattman and
+Naimi \cite[p.~3]{gmn}. The moves defining these families are reversible, so one may start at that graph.
+
+\newpage
+\begin{corollary}\label{cor:forward}
+Let $G$ be a finite simple graph of minimum degree at least six. Every graph
+reachable from $G$ by forward and ordinary reverse moves is reachable up to
+isomorphism by forward moves alone if and only if no vertex of degree six
+has a perfect matching among its neighbours, that is, three disjoint edges
+covering all six neighbours.
+\end{corollary}
+\begin{proof}
+Follow a fixed history until the first deletion of an original vertex.
+As in the degree argument of Gregg, Mattman, Porat and Todd
+\cite[Lemmas~3.1--3.2, pp.~4--5]{gmpt} and Zhou's triangle description
+\cite[Lemma~12, pp.~10--11]{zhou}, record a collection of edge-disjoint
+triangles of $G$, initially empty. Each recorded triangle has its edges
+replaced by spokes to a distinct centre. Its vertices remain independent
+because no pair belongs to two recorded triangles. Thus every current
+triangle uses only uncovered original edges. A forward move adds such
+a triangle to the collection and a reverse at a centre erases its triangle.
+
+An original vertex of initial degree $d$ in $t$ recorded triangles has
+degree $d-t$, where $2t\le d$. A first deletion therefore requires
+$d-t=3$, forcing $d=6$ and $t=3$. The three opposite edges give the
+matching. In its absence the description persists, and one can realize
+the final collection by forward moves in any order.
+
+Conversely, for a matching at a vertex $v$, perform the three forward moves
+on the triangles through $v$ and each matched edge, then reverse at $v$.
+This generalizes Zhou's $K_7$ construction \cite[p.~2]{zhou}. The three
+centres now have degree four and each surviving original vertex has degree
+at least five. The graph has two more vertices than $G$ and no vertex of
+degree three, whereas the last move of any nonempty forward history leaves
+a degree-three centre.
+\end{proof}
+
+Gregg, Mattman, Porat and Todd proved that forward moves suffice in
+the reversible family of the complete tripartite graph $K_{a,b,c}$
+($1\le a\le b\le c$) if $a+b>6$ or $b>3$
+\cite[Lemma~3.1, pp.~4--5, and Lemma~3.2, p.~5]{gmpt}. For $K_{3,3,9}$
+the proof of Lemma~3.5 \cite[p.~8]{gmpt} reports 298 graphs in the full
+family and 237 forward descendants, counting the starting graph.
+The family in \cite[Fig.~1, p.~2]{gmpt} uses strong reverses, so by
+Theorem~1 it agrees with the ordinary family at minimum degree at least
+six. Corollary~\ref{cor:forward} generalizes
+the degree-six cases and recovers Zhou's result at seven
+\cite[Theorem~2, p.~2]{zhou}. In $K_{1,5,c}$ ($c\ge5$) and $K_{2,4,c}$ ($c\ge4$) the degree-six
+neighbourhoods are $K_{1,5}$ and $K_{2,4}$ respectively, with no perfect
+matching. In $K_{3,3,9}$ each is $K_{3,3}$ and has a perfect matching.
+
+\paragraph{Complete multipartite graphs.}
+Let $1\le a_1\le\cdots\le a_n$ be the part sizes, with $n\ge2$.
+The minimum degree is $s=a_1+\cdots+a_{n-1}$. For $s>6$ forward
+sufficiency follows also from \cite[Lemma~4.1, p.~10]{gmpt}. For $s=6$ it holds
+exactly when $a_{n-1}>3$. Indeed, a degree-six vertex lies in a largest
+part. Among its six neighbours a part of size greater than three
+precludes a perfect matching. Otherwise list the six neighbours in
+consecutive groups by part and pair position $i$ with $i+3$ for
+$i=1,2,3$. These positions always belong to different parts.
+
+This gives a boundary exception to Lemma~4.2 as stated in
+\cite[arXiv v2, p.~10]{gmpt}, which asserts forward sufficiency for
+$n>6$. For $n\ge7$ the only exceptions have seven parts of sizes
+$1,1,1,1,1,1,c$ with $c\ge1$. Indeed, $s\ge n-1$, with equality
+precisely when the first $n-1$ parts are singletons. The case $c=1$
+is Zhou's $K_7$ example \cite[p.~2]{zhou}.
+
+\clearpage
+\paragraph{Proof scope.}
+In Lean, \href{https://raw.githubusercontent.com/the-omega-institute/trureturing/174566554593500a6fadb9069793dea7a3b2908a/D5/S3/Combinatorics/Graph/DeltaY/SharpThreshold.lean}{\texttt{DeltaY.zhou\_sharp\_threshold}}
+gives the sharp threshold for equality up to isomorphism.
+The declaration \href{https://raw.githubusercontent.com/the-omega-institute/trureturing/174566554593500a6fadb9069793dea7a3b2908a/D5/S3/Combinatorics/Graph/DeltaY/TwoColorInvariant.lean}{\texttt{DeltaY.source\_reachable\_reverse\_independent}}
+gives independence for each available reverse under the degree-six bound.
+
+The script \texttt{verify\_witness.py}
+checks the five steps in Table~1. The five-move lower bound, both
+corollaries, the multipartite classification and the comparisons with prior
+work have written proofs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{ce} H.-C. Chang and J. Erickson,
+\emph{Electrical Reduction, Homotopy Moves, and Defect},
+\href{https://arxiv.org/abs/1510.00571v1}{arXiv:1510.00571v1} (2015).
+\bibitem{epi} G. V. Epifanov,
+\emph{Reduction of a plane graph to an edge by a star-triangle transformation},
+Soviet Math. Dokl. 7 (1966), 13--17.
+\bibitem{fp} T. A. Feo and J. S. Provan,
+\emph{Delta-Wye Transformations and the Efficient Reduction of Two-Terminal Planar Graphs},
+\href{https://doi.org/10.1287/opre.41.3.572}{Operations Research 41 (1993), 572--582}.
+\bibitem{gmn} N. Goldberg, T. W. Mattman and R. Naimi,
+\emph{Many, many more intrinsically knotted graphs},
+\href{https://doi.org/10.2140/agt.2014.14.1801}{Algebraic \& Geometric Topology 14 (2014), 1801--1823}.
+Page references are to \href{https://arxiv.org/abs/1109.1632v4}{arXiv:1109.1632v4} (2012).
+\bibitem{gmpt} D. Gregg, T. W. Mattman, Z. Porat and G. Todd,
+\emph{Family sizes for complete multipartite graphs},
+\href{https://doi.org/10.2140/involve.2022.15.669}{Involve 15 (2022), 669--686}.
+Numbering and pages refer to \href{https://arxiv.org/abs/2008.12975v2}{arXiv:2008.12975v2} (2021).
+\bibitem{jy} S. Jeffries and K. Yeats,
+\emph{A degree preserving delta wye transformation with applications to 6-regular graphs and Feynman periods},
+\href{https://arxiv.org/abs/2110.07764v2}{arXiv:2110.07764v2} (2022).
+\bibitem{zhou} Z. Zhou, \emph{$\Delta$-Y Moves and Partial Steiner Systems},
+\href{https://arxiv.org/pdf/2609.08963v1}{arXiv:2609.08963v1} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

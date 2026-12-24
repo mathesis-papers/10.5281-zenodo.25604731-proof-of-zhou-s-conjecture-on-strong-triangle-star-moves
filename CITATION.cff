@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Proof of Zhou’s conjecture on strong triangle–star moves"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhou-strong-reverse-degree-six?version=3"
+license: "CC-BY-4.0"

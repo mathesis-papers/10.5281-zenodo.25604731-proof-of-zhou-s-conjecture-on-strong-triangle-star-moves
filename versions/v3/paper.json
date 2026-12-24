@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 63454,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c75dcd2a9f3cd79bf48e22f2ab9804d6c08036711b7341140d829539624c12ed",
+      "sha256": "c75dcd2a9f3cd79bf48e22f2ab9804d6c08036711b7341140d829539624c12ed"
+    },
+    "source": {
+      "bytes": 9436,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "064500fa032cc9164003b6953a47cdf16596b06649108ad9ca4450fb79be0850",
+      "sha256": "064500fa032cc9164003b6953a47cdf16596b06649108ad9ca4450fb79be0850"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "A two-colour invariant proves Zhou’s conjecture (arXiv:2609.08963v1, §2, p. 4, after Lemma 10) that six is the sharp minimum degree forcing every reverse triangle–star move to be strong throughout every finite history. The argument extends the six-regular case implicit in Jeffries and Yeats to graphs of mixed degrees. We exhibit a five-move history that loses an edge at minimum degree five and prove that no shorter history can do so. For minimum degree at least six, a matching criterion characterizes when forward moves suffice, extending cases studied by Gregg, Mattman, Porat and Todd.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 63454,
+      "sha256": "c75dcd2a9f3cd79bf48e22f2ab9804d6c08036711b7341140d829539624c12ed",
+      "url": "/api/v1/collected-papers/zhou-strong-reverse-degree-six/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T14:53:09.364263074Z",
+    "record": "zhou-strong-reverse-degree-six",
+    "repository_name": "10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves",
+    "source": {
+      "bytes": 9436,
+      "sha256": "064500fa032cc9164003b6953a47cdf16596b06649108ad9ca4450fb79be0850",
+      "url": "/api/v1/collected-papers/zhou-strong-reverse-degree-six/files/source?version=3"
+    },
+    "title": "Proof of Zhou’s conjecture on strong triangle–star moves",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T14:53:09.364263074Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "zhou-strong-reverse-degree-six"
+  }
+}

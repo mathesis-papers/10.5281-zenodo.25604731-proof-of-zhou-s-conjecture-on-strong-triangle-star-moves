@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zhou-strong-reverse-degree-six:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": null,
+      "lineage": "collected:zhou-strong-reverse-degree-six:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhou-strong-reverse-degree-six",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite simple graph in which every vertex has degree at least\nsix. After any finite sequence of forward and ordinary reverse moves from\n$G$, every vertex of degree three has independent neighbours. Thus allowing\nonly strong reverses leaves the reachable family unchanged. There exists a\nfinite simple graph of minimum degree five for which the two reachable\nfamilies differ even up to isomorphism.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Zhou’s conjecture on strong triangle–star moves",
+      "toolchain": null,
+      "version": 3,
+      "work": "zhou-strong-reverse-degree-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zhou-strong-reverse-degree-six:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:zhou-strong-reverse-degree-six:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhou-strong-reverse-degree-six",
+      "scope": "in_scope",
+      "statement": "From a finite simple graph of minimum degree at least six, allowing\nparallel edges in reverse moves, merging them, or requiring strong reverses\ngives the same histories. In particular no graph\nin the family contains a degree-three vertex on a triangle.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Zhou’s conjecture on strong triangle–star moves",
+      "toolchain": null,
+      "version": 3,
+      "work": "zhou-strong-reverse-degree-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zhou-strong-reverse-degree-six:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:zhou-strong-reverse-degree-six:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhou-strong-reverse-degree-six",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite simple graph of minimum degree at least six. Every graph\nreachable from $G$ by forward and ordinary reverse moves is reachable up to\nisomorphism by forward moves alone if and only if no vertex of degree six\nhas a perfect matching among its neighbours, that is, three disjoint edges\ncovering all six neighbours.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of Zhou’s conjecture on strong triangle–star moves",
+      "toolchain": null,
+      "version": 3,
+      "work": "zhou-strong-reverse-degree-six"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "zhou-strong-reverse-degree-six"
+}
